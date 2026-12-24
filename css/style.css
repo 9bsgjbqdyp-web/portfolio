@@ -35,6 +35,9 @@ body {
     color: #ffffff;
     text-decoration: none;
 }
+.hero a:hover {
+    text-decoration: underline;
+}
 
 main {
     max-width: 900px;
